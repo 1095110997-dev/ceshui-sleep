@@ -133,6 +133,24 @@ input{font:500 0.39rem/1.3 "Helvetica Neue",Arial,sans-serif;height:0.66rem;min-
 .output:empty{margin-top:0}
 @media (max-width:350px){.fLabel,.textbtn,.pickerlabel,.disclose,.pill,.quiet{font-size:13px}.hint,.notice,.caption,.sideinfo,.minor{font-size:12px}.setting .pill{min-height:38px}.layerpic{width:2.98rem}.entry{min-height:40px}}
 @media (prefers-reduced-motion:reduce){.meter{transition:none}}
+.citeBtn,.refMeta,.numBand{display:flex;align-items:center;justify-content:space-between}
+.citeBtn,.refTag{color:#a5421d}
+.refPanel{background:#e8ece8;border-radius:0.12rem;padding:0.23rem 0.27rem}
+.numBand .focusnum{font-size:0.56rem;line-height:1.25}
+.numBand .focusnum span{font-size:0.31rem}
+.refTag{font-size:0.23rem}
+.refDesc,.refFinding{font-size:0.26rem;line-height:1.65;margin:0.12rem 0 0;color:#34474a}
+.refFinding{margin-bottom:0.12rem}
+.refTitle{font-weight:550;font-size:0.3rem;line-height:1.45;overflow-wrap:anywhere;margin:0.11rem 0 0.06rem}
+.refItem{border-top:1px solid #c3ceca;padding:0.25rem 0 0.04rem}
+.refItem .citeBtn{margin-left:auto}
+.poseTip{margin:0 0 0.15rem}
+.poseWords{max-width:58%}
+.moreHelp{margin-top:0.16rem}
+.prediction .endcopy{padding-top:0}
+.prediction .endcopy .primary{margin-top:0.08rem}
+.refMeta .minor{font-size:0.22rem}
+@media(max-width:350px){.refTag{font-size:0.21rem}.native .alt .quiet{font-size:0.21rem}.native .alt .textbtn{font-size:0.23rem}}
 
 html{font-size:min(13.333333vw,54px);background:#f6f7f4}
 body{min-height:100vh;margin:0 auto}
